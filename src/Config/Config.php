@@ -14,6 +14,12 @@ class Config
             $dotenv = Dotenv::createImmutable(__DIR__);
             $dotenv->load();
             self::$config = $_ENV;
+
+            // self::defineConstant('SubDomain');
+            // self::defineConstant('Client_ID');
+            // self::defineConstant('Client_Secret');
+            // self::defineConstant('CodeAPI');
+            // self::defineConstant('Redirect_URI');
         }
         
     }
